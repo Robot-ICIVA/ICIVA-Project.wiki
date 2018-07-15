@@ -3,9 +3,13 @@
 **Robot**
 * [Descripción](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Descripci%C3%B3n-del-Robot)
 
+**Comunicación**
+* [Protocolo de Comunicación]()
+
 **Planificación de Trayectoria**
 
 * [Implementación](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Planificaci%C3%B3n-de-Trayectoria)
 
-**Comunicación**
-* [Protocolo de Comunicación]()
+**Control de Movimiento**
+* [Caracterización de Motores]()
+* [Movimietno Holonómico]()
