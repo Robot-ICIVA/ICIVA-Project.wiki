@@ -1,10 +1,10 @@
-## Visión Superior del Robot
+## Vista Superior del Robot
 ![](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Robot/Imagenes/VistaSuperior.png)
-## Visión Frontal del Robot
+## Vista Frontal del Robot
 ![](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Robot/Imagenes/VistaFrontal.png)
-## Visión Lateral del Robot
+## Vista Lateral del Robot
 ![](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Robot/Imagenes/VistaLateral.png)
-## Visión Inferior del Robot
+## Vista Inferior del Robot
 ![](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Robot/Imagenes/VistaInferior.png)
 
 
