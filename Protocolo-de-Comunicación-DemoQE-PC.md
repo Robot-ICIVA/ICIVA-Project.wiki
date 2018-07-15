@@ -2,7 +2,9 @@
 ## **Protocolo de comunicación DemoQE-PC:**
 
 El protocolo de comunicación a implementar consta de una cabecera compuesta de 2 bytes, un byte de sinscronización (0xFF), y un byte que indica el tamaño del paquete.
+
 Los bytes de data contenidos en el paquete siguen la convención de dejar el bit más significativo del byte en cero ("0A1A1A1A1A1A1A1”) ya que de esta forma el byte de sincronización es irrepetible en la trama.
+
 En el caso de la comunicación desde la PC al Microcontrolador, se utiliza el paquete para enviar los comandos al micro.
 Los comandos implementados son:
 * set_PWM (0x01): Coloca el PWM de la rueda derecha e izquierda con las direcciones definidas en la trama
