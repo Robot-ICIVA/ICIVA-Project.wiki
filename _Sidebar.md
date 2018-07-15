@@ -5,7 +5,7 @@
 
 **Comunicación**
 * [Interfaz Bluetooth](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Comunicacion-Bluetooth)
-* [Protocolo de Comunicación]()
+* [Protocolo de Comunicación](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Protocolo-de-Comunicaci%C3%B3n-DemoQE-PC)
 
 **Planificación de Trayectoria**
 
