@@ -1,1 +1,0 @@
-El esquema de movimiento empleado para el robot móvil fue el holonómico
