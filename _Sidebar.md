@@ -4,6 +4,7 @@
 * [Descripción](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Descripci%C3%B3n-del-Robot)
 
 **Comunicación**
+* [Interfaz Bluetooth]()
 * [Protocolo de Comunicación]()
 
 **Planificación de Trayectoria**
