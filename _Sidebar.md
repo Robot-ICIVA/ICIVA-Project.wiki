@@ -12,5 +12,5 @@
 * [Implementación](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Planificaci%C3%B3n-de-Trayectoria)
 
 **Control de Movimiento**
-* [Caracterización de Motores]()
+* [Caracterización de Motores](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/wiki/Modelado-de-motor-DC)
 * [Movimietno Holonómico]()
