@@ -1,4 +1,3 @@
-[Protocolo Ultrasonido](#protocolo-de-comunicación-particular-para-el-sensor-ultrasonido)
 ## **Protocolo de comunicación DemoQE-PC:**
 
 El protocolo de comunicación a implementar consta de una cabecera compuesta de 2 bytes, un byte de sinscronización (0xFF), y un byte que indica el tamaño del paquete.
