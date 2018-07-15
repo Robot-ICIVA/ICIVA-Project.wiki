@@ -1,11 +1,23 @@
 # Mapa
 ## Rejilla Probabilistica de ocupacion aplicado como campos de atraccion y repulsion
-Se realizo una discretizacion del entorno en centimetros donde manejamos una matriz cuyas celdas contienen un valor de probabilidad el cual indica la certidumbre de un objeto al cual se quiere llegar o al cual se quiere alejar.
+Se realizo una discretizacion del entorno en centimetros donde se maneja una matriz cuyas celdas contienen un valor de probabilidad el cual indica la certidumbre de un objeto al cual se quiere llegar o del cual se quiere alejar.
 ## Gaussianas
+Se calculo con la funcion de densidad de probabilidad gaussiana, la probabilidad obtenida en cada punto de discretizacion del campo de la rejilla de probabilidad, lo que es equivalente a cada celda de la matriz. Esto con respecto a la celda del centroide donde esta ubicado el objeto atractivo o el objeto repulsivo. Todas las campanas tanto atractivas como repulsivas fueron truncadas como valores máximo en el caso de las positivas como "1" y en el caso de las negativas tendrán un valor minimo de "-1".
+## Campanas negativas truncadas en ancho de banda
+Se realizaron campanas con amplitud negativas con el fin de representar a nivel simbolico el objeto el cual se quiere evitar, de tal forma de evitar en todo momento ir hacia los valores negativos. 
+Las campanas repulsivas se le delimitaron su ancho de banda para que solamente actuara su campo de probabilidad en un rango determinado, esto debido a que el campo solo fuese repulsivo en un área y no afectara a todo el mapa.
 # Algoritmo de trayectoria
+Este algoritmo busca realizar una trayectoria basandose en un movimiento hacia el mayor valor de probabilidad hasta llegar a la cima de la campana donde la probabilidad es "1". 
 ## Movimiento basado en la probabilidad
+Se puede apreciar una seleccion del púnto inicial entre sus 8 vecinos, donde el proximo punto de la trayectoria siempre se inclina hacia el mayor valor de probabilidad que contenga uno de sus vecinos y asi sucesivamente hasta llegar a la cima. De esta forma se puede interpretar como si fuera una particula escalando por una campana de gauss en 3D.  
 ## Pared de probabilidad
+Para evitar quedarse atascado en un loop de dos o mas probabilidades donde al moverse de posicion regrese a la anterior por el valor de probabilidad, se procedio a realizar una sustitucion de cada valor de probabilidad recorrido en la celda por una probabilidad de cero "0", de esta forma se va realizando un muro de ceros, donde el algoritmo de busqueda evitara volver a pasar por algun valor ya recorrido. 
 ## Trayectoria primitiva
+Luego de lo explicado anteriormente se logra realizar una trayectoria inicial donde siempre que pueda escalar la gaussiana la particula de busqueda, esta encontrara un camino para llegar al objeto. Por otro lado la trayectoria no se presenta muy limpia que digamos, ya que este realiza busquedas en ocasiones generando pozos de probabilidad donde no pudo encontrar al primer intento la trayectoria deseada. Esto ocasiona que la trayectoria recorra areas nada optimas para que recorra el vehiculo.
 ## Subtrayectoria de puente alternativo
+Al encontrarnos con el problema planteado anteriormente, se presenta la solucion de busqueda de una trayectoria alternativa para optimizar el camino y poder llegar al objetivo.
 ## Calculo de Subtrayectoria
+Para ello tomamos como punto inicial el primer valor que presente mas de dos vecinos. Ya que al presentar mas de dos vecinos implica que ha comenzado el pozo de probabilidad. Posteriormente tomamos como punto final el ultimo valor que presente mas de dos vecinos, esto implica que ha finalizado el pozo de probabilidad y todos aquellos pozos pequeños que hayan estado en el medio, por lo tanto hemos identificado los dos puntos a enlazar para poder tener una trayectoria limpia y optimizada.
+Luego de haber identificado los puntos de inicio y de finalizacion de esta trayectoria puente o alternativa procedemos a calcular el camino a recorrer para enalzar estos dos puntos, para ello aplicamos el mismo algoritmo de busqueda de trayectoria con una gaussiana, colocando el punto de llegada como la cima de una gaussiana y dejando que el punto de incio sea la particula a escalar la gaussiana para realizar esta trayectoria particular, siempre respetando la probabilidades de de los campos repulsivos. Al haber realizado esta trayectoria auxiliar, presentamos un puente que nos permite visualizar tener una trayectoria completa desde el punto de inicio hasta el punto del objeto atractivo mas cercano.
 ## Trayectoria corregida
+Se pudo obtener la trayectoria corregida al insertar en la trayectoria original y primitiva el puente calculado en la trayectoria alternativa y habiendo eliminado del medio los pozos de probabilidad presentados en el camino. De esta forma obtenemos una trayectoria limpia de inicio a fin. 
