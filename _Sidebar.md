@@ -13,4 +13,4 @@
 
 **Control de Movimiento**
 * [Caracterización de Motores](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/wiki/Modelado-de-motor-DC)
-* [Movimiento Holonómico](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Movimiento-Holon%C3%B3mico)
+* [Esquema de Movimiento](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Movimiento-Holon%C3%B3mico)
