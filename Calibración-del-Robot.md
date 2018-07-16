@@ -15,3 +15,6 @@ Para esto, se procedieron a realizar diferentes pruebas sobre el robot real (fig
 
 ![](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Control/Imagenes/Calibracion.png)
 
+De esta forma, midiendo la velocidad real del robot para los PWM colocados a las ruedas, se puede obtener un conjunto de datos que nos permitan aproximar un polinimio, cuyo variable de entrada sea la velocidad que se desea colocar en la rueda, y que nos retorne el PWM que debe ser aplicado para obtener dicha velocidad.
+Estos resultados se presentan en la siguiente figura.
+![](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Control/Imagenes/PolinomioAjuste.png)
