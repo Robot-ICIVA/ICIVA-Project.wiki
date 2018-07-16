@@ -11,4 +11,7 @@ Tomando en cuenta que el robot sel desplaza con una velocidad lineal v, y una ra
 
 Como las velocidades de las ruedas depende del PWM aplicado a los motores DC, para tener un modela del robot se debe tener calibrada la relación PWM de entrada frente a la velocidad real de salida.
 
-Para esto, se procedieron a realizar diferentes pruebas sobre el robot real (figura inferior), en las cuales se colocaba el PWM de las ruedas derecha e izquierda, en búsqueda de un movimiento en linea recta ( w = 0), de forma que se 
+Para esto, se procedieron a realizar diferentes pruebas sobre el robot real (figura inferior), en las cuales se colocaba el PWM de las ruedas derecha e izquierda, en búsqueda de un movimiento en linea recta ( w = 0), lo que implica que las velocidades lineales en cada rueda deben ser iguales entre sí e iguales a la velocidad lineal del robot (ecuación 2).
+
+![](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Control/Imagenes/Calibracion.png)
+
