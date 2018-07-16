@@ -13,4 +13,5 @@ Para realizar el movimiento del robot a través de los puntos de control se opt�
 
 El vector de orientación del robot es calculado mediante la posición de los círculos presentes en la parte superior del robot. La posición del robot es el punto medio de las coordenadas del centro de los círculos que se encuentran en la parte superior del vehículo. Esto se puede apreciar en la figura inferior, donde se ha dibujado la posición del robot calculada sobre la imagen real
 
-![](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Control/Trayectorias/RealRobot.jpg)
+![](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Control/Trayectorias/RealRobot.jpg
+
