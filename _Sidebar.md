@@ -14,3 +14,4 @@
 **Control de Movimiento**
 * [Caracterización de Motores](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/wiki/Modelado-de-motor-DC)
 * [Esquema de Movimiento](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Esquema-de-Movimiento)
+* [Calibración del Robot](https://github.com/Robot-ICIVA/ICIVA-Project/wiki/Calibraci%C3%B3n-del-Robot)
