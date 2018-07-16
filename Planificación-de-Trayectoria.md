@@ -5,7 +5,7 @@ Se realizó una discretización del entorno en centímetros donde se maneja una 
 ![Rejilla](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Planificacion%20de%20Trayectoria/Rejilla.png)
 
 ## Gaussianas
-Se calculó con la función de densidad de probabilidad gaussiana, la probabilidad obtenida en cada punto de discretización del campo de la rejilla de probabilidad, lo que es equivalente a cada celda de la matriz. Esto con respecto a la celda del centroide donde esta ubicado el objeto atractivo o el objeto repulsivo. Todas las campanas tanto atractivas como repulsivas fueron truncadas como valores máximo en el caso de las positivas como "1" y en el caso de las negativas tendrán un valor mínimo de "-1".
+Se calculó con la función de densidad de probabilidad gaussiana, la probabilidad obtenida en cada punto de discretización del campo de la rejilla de probabilidad, lo que es equivalente a cada celda de la matriz. Esto con respecto a la celda del centroide donde está ubicado el objeto atractivo o el objeto repulsivo. Todas las campanas tanto atractivas como repulsivas fueron definidas como valores máximo en el caso de las positivas como "1" y en el caso de las negativas tendrán un valor mínimo de "-1".
 
 ![Gaussianas](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Planificacion%20de%20Trayectoria/FDP_Gauss.png)
 
@@ -25,13 +25,13 @@ Campos de probabilidad con degradado de la campana:
 ![Degradado](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Planificacion%20de%20Trayectoria/Prob_degradado.png)
 
 # Algoritmo de trayectoria
-Este algoritmo busca realizar una trayectoria basándose en un movimiento hacia el mayor valor de probabilidad hasta llegar a la cima de la campana donde la probabilidad es "1". 
+Este algoritmo busca realizar una trayectoria basándose en un movimiento hacia el mayor valor de probabilidad hasta llegar a la cima de la campana donde la probabilidad es "1" donde se encuentra el centroide de los objetivos. 
 
 ## Movimiento basado en la probabilidad
 Se puede apreciar una selección del punto inicial entre sus 8 vecinos, donde el próximo punto de la trayectoria siempre se inclina hacia el mayor valor de probabilidad que contenga uno de sus vecinos y así sucesivamente hasta llegar a la cima. De esta forma se puede interpretar como si fuera una partícula escalando por una campana de Gauss en 3D.  
 
 ## Pared de probabilidad
-Para evitar quedarse atascado en un loop de dos o mas probabilidades donde al moverse de posición regrese a la anterior por el valor de probabilidad, se procedió a realizar una sustitución de cada valor de probabilidad recorrido en la celda por una probabilidad de cero "0", de esta forma se va realizando un muro de ceros, donde el algoritmo de búsqueda evitará volver a pasar por algún valor ya recorrido. 
+Para evitar quedarse atascado en un loop de dos o mas probabilidades donde al moverse de posición regrese a la anterior por el valor de probabilidad, se procedió a realizar una sustitución de cada valor de probabilidad recorrido en la celda por una probabilidad de cero "0", de esta forma se va realizando un recorrido de ceros, donde el algoritmo de búsqueda evitará volver a pasar por algún valor ya recorrido. 
 
 ## Trayectoria primitiva
 Luego de lo explicado anteriormente se logra realizar una trayectoria inicial donde siempre que pueda escalar la gaussiana la partícula de búsqueda, esta encontrara un camino para llegar al objeto. Por otro lado la trayectoria no se presenta muy limpia que digamos, ya que este realiza búsquedas en ocasiones generando pozos de probabilidad donde no pudo encontrar al primer intento la trayectoria deseada. Esto ocasiona que la trayectoria recorra áreas nada optimas para que recorra el vehículo.
@@ -56,6 +56,7 @@ Se pudo obtener la trayectoria corregida al insertar en la trayectoria original 
 ![Try blanca](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Planificacion%20de%20Trayectoria/Trayectoria%20pozo_Final_blanco.png)
 
 Trayectorias completas:
+A continuación se muestran una serie de trayectorias en donde se observa desde el caso mas sencillo en linea recta hasta la evasión de obstáculos para llegar al objetivo.
 
 ![Recta](https://github.com/Robot-ICIVA/ICIVA-Project/blob/master/Planificacion%20de%20Trayectoria/Trayectoria%20Recta.png)
 
